@@ -1,6 +1,6 @@
-# Backup Türleri Arasındaki Temel Farklar
+# Yedekleme Türlerinin Karşılaştırılması
 
-Bu dokümanda şu backup yöntemleri karşılaştırılmıştır:
+Bu notlar dört yedekleme yöntemini iki başlıkta karşılaştırır.
 
 * Ayna yedekleme ve tam yedekleme
 * Disk imajı ve anlık görüntü
